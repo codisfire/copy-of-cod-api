@@ -66,15 +66,43 @@ async function loadCharacterRoster() {
   }
 }
 
-// Mirrors search_character() from api.py for instant offline/online filtering
+const GAME_GROUPS = {
+  "cod4": ["call of duty 4: modern warfare", "modern warfare (2019)"],
+  "mw": ["call of duty 4: modern warfare", "modern warfare (2019)"],
+  "mw1": ["call of duty 4: modern warfare", "modern warfare (2019)"],
+  "modern warfare 1": ["call of duty 4: modern warfare", "modern warfare (2019)"],
+  "mw2": ["modern warfare 2 (2009)", "modern warfare ii (2022)"],
+  "modern warfare 2": ["modern warfare 2 (2009)", "modern warfare ii (2022)"],
+  "mwii": ["modern warfare 2 (2009)", "modern warfare ii (2022)"],
+  "modern warfare ii": ["modern warfare 2 (2009)", "modern warfare ii (2022)"],
+  "mw3": ["modern warfare 3 (2011)", "modern warfare iii (2023)"],
+  "modern warfare 3": ["modern warfare 3 (2011)", "modern warfare iii (2023)"],
+  "mwiii": ["modern warfare 3 (2011)", "modern warfare iii (2023)"],
+  "modern warfare iii": ["modern warfare 3 (2011)", "modern warfare iii (2023)"],
+  "mw4": ["modern warfare 4 (2026)"],
+  "modern warfare 4": ["modern warfare 4 (2026)"]
+};
+
 function filterCharacters(query) {
   const q = query.trim().toLowerCase();
   if (!q) return allCharacters;
+
+  // If the search matches a grouped game alias, return characters from either version
+  if (GAME_GROUPS[q]) {
+    const targets = GAME_GROUPS[q];
+    return allCharacters.filter((c) => {
+      const gamesLower = c.games.map((g) => g.toLowerCase());
+      return targets.some((t) => gamesLower.some((g) => g.includes(t)));
+    });
+  }
+
+  // Otherwise do normal search across name, games, faction, and first appearance
   return allCharacters.filter((c) => {
     const combined = `${c.name} ${c.games.join(" ")} ${c.faction} ${c.first_appearance}`.toLowerCase();
     return combined.includes(q);
   });
 }
+
 
 // -----------------------------
 // COD-DEX ACTIONS & LOGGING
