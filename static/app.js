@@ -307,7 +307,7 @@ function setupEventListeners() {
     const val = e.target.value;
     renderSearchResults(filterCharacters(val));
     clearTimeout(searchTimeout);
-    if (val.trim()) {searchTimeout = setTimeout(() => logInteraction(Searched for: ${val.trim()}), 600);}});
+    if (val.trim()) {searchTimeout = setTimeout(() => logInteraction('Searched for: ${val.trim()}'), 600);}});
 document.getElementById("clear-search").addEventListener("click", () => {
 searchInput.value = "";
 renderSearchResults(allCharacters);
