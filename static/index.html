@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>CoD-dex | Tactical Character Index</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <span class="status-dot" id="network-status" title="Online"></span>
+      <h1>CoD-DEX <span class="badge">TAC-NET</span></h1>
+    </div>
+    <button id="install-btn" class="btn-outline hidden">Install App</button>
+  </header>
+
+  <nav class="tab-nav">
+    <button class="tab-btn active" data-tab="search-tab">Search</button>
+    <button class="tab-btn" data-tab="codex-tab">My CoD-dex (<span id="codex-count">0</span>)</button>
+    <button class="tab-btn" data-tab="charts-tab">Intel Charts</button>
+    <button class="tab-btn" data-tab="logs-tab">Logs</button>
+    <button class="tab-btn" data-tab="help-tab">Help</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: SEARCH CHARACTERS -->
+    <section id="search-tab" class="tab-panel active">
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search operator, faction (Task Force 141), or game..."
+          autocomplete="off"
+        />
+        <button id="clear-search" class="btn-ghost">Clear</button>
+      </div>
+      <p class="subtext" id="search-summary">Showing all operators</p>
+      <div id="search-results" class="card-grid"></div>
+    </section>
+
+    <!-- TAB 2: PERSONAL COD-DEX -->
+    <section id="codex-tab" class="tab-panel">
+      <div class="panel-header">
+        <h2>Saved Operators</h2>
+        <button id="clear-codex-btn" class="btn-danger">Clear All</button>
+      </div>
+      <div id="codex-list" class="card-grid"></div>
+    </section>
+
+    <!-- TAB 3: CHARTS (Mirrors chart.py) -->
+    <section id="charts-tab" class="tab-panel">
+      <div class="chart-card">
+        <h3>CoD-dex Completion Progress</h3>
+        <div class="chart-wrapper small-chart">
+          <canvas id="progressChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Characters per Faction</h3>
+        <div class="chart-wrapper">
+          <canvas id="factionChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Characters per Game</h3>
+        <div class="chart-wrapper">
+          <canvas id="gameChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: INTERACTION LOG -->
+    <section id="logs-tab" class="tab-panel">
+      <div class="panel-header">
+        <h2>Interaction Log</h2>
+        <button id="clear-logs-btn" class="btn-outline">Clear Log</button>
+      </div>
+      <div id="log-terminal" class="terminal"></div>
+    </section>
+
+    <!-- TAB 5: HELP / TROUBLESHOOTING -->
+    <section id="help-tab" class="tab-panel">
+      <div class="help-card">
+        <h2>CoD-dex Field Manual & Troubleshooting</h2>
+        <h3>Tactical Modules</h3>
+        <ul>
+          <li><strong>Search:</strong> Filter operators by name, faction, or game. Works offline once loaded.</li>
+          <li><strong>My CoD-dex:</strong> Your personal roster stored locally on your device.</li>
+          <li><strong>Intel Charts:</strong> Live breakdown of factions, games, and your collection progress.</li>
+          <li><strong>Logs:</strong> Timestamped audit trail of your searches, additions, and removals.</li>
+        </ul>
+        <h3>Common Issues & Fixes</h3>
+        <ul>
+          <li><strong>Character not found:</strong> Check spelling or try a broader keyword (e.g., "Ghosts" or "141").</li>
+          <li><strong>Offline Mode:</strong> If the Flask server is stopped, the app automatically uses cached roster data.</li>
+          <li><strong>Install on Phone/Desktop:</strong> Click <em>Install App</em> at the top or use your browser's "Add to Home Screen" menu.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
