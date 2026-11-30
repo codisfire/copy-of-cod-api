@@ -22,14 +22,14 @@ character_list = [
     "games": ["Modern Warfare II (2022)", "Modern Warfare III (2023)"],
     "faction": "Task Force 141",
     "first_appearance": "Modern Warfare II (2022)",
-    "wiki_url": "https://callofduty.fandom.com/wiki/Simon_Riley_(Reboot)"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Simon_%22Ghost%22_Riley_(Reboot)"
   },
   {
     "name": "Johnny 'Soap' MacTavish",
     "games": ["Modern Warfare II (2022)", "Modern Warfare III (2023)"],
     "faction": "Task Force 141",
     "first_appearance": "Modern Warfare II (2022)",
-    "wiki_url": "https://callofduty.fandom.com/wiki/Johnny_MacTavish_(Reboot)"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Johnny_%22Soap%22_MacTavish"
   },
   {
     "name": "Alejandro Vargas",
