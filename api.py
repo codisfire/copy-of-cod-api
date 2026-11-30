@@ -177,14 +177,14 @@ character_list = [
     "games": ["Modern Warfare II (2022)", "Modern Warfare III (2023)", "Modern Warfare 4 (2026)"],
     "faction": "Las Almas Cartel",
     "first_appearance": "Modern Warfare II (2022)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Valeria_Garza"
   },
   {
     "name": "Milena Romanova",
     "games": ["Modern Warfare III (2023)", "Modern Warfare 4 (2026)"],
     "faction": "Konni Group",
     "first_appearance": "Modern Warfare III (2023)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Milena_Romanova"
   },
 
   # --- NEW IN MODERN WARFARE 4 (2026) ---
@@ -193,84 +193,91 @@ character_list = [
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Sierra-1 (ROK Marines)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Park_Hyun-Jun"
   },
   {
     "name": "Kwon 'Kal' Hae-Soo",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Sierra-1 (ROK Army Special Warfare Command)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Kwon_%22Kal%22_Hae-Soo"
   },
   {
     "name": "So Jae-Woo",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Sierra-1 (ROK Marines)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/So_Jae-Woo"
   },
   {
     "name": "Cho 'Chow' Han",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Sierra-1 (ROK Marines)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Cho_%22Chow%22_Han"
   },
   {
     "name": "Yun Jong-Moon",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Sierra-1 (ROK Marines)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Yun_Jong-Moon"
   },
   {
     "name": "Ju Kwon",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "ROK Marines",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Ju_Kwon"
   },
   {
     "name": "Lt. Reginald West",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "US Marine Corps",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Reginald_West"
   },
   {
     "name": "Corp. Joseph Dunn",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "US Marine Corps",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Joseph_Dunn"
   },
   {
     "name": "Colonel Shaw",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "US Military",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Shaw_(Modern_Warfare_4)"
   },
   {
     "name": "The Archer",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Black Market / Mercenary",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/The_Archer"
   },
   {
     "name": "Ri Seung-Ho",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "North Korea (Supreme Leader)",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Ri_Seung-Ho"
   },
   {
     "name": "Ri Ju-Young",
     "games": ["Modern Warfare 4 (2026)"],
     "faction": "Korean People's Army",
     "first_appearance": "Modern Warfare 4 (2026)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Ri_Ju-Young"
+  },
+    {
+    "name": "Lt. Ko Jin-Hyuk",
+    "games": ["Modern Warfare 4 (2026)"],
+    "faction": "Korean People's Army (formerly); ROK Marine Corps; North Korean Resistance",
+    "first_appearance": "Modern Warfare 4 (2026)",
+    "wiki_url": "https://callofduty.fandom.com/wiki/Ko_Jin-Hyuk"
   },
   {
     "name": "Captain John Price (OG)",
@@ -284,70 +291,70 @@ character_list = [
     "games": ["Call of Duty 4: Modern Warfare", "Modern Warfare 2 (2009)", "Modern Warfare 3 (2011)"],
     "faction": "SAS; Task Force 141",
     "first_appearance": "Call of Duty 4: Modern Warfare",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/John_%22Soap%22_MacTavish"
   },
   {
     "name": "Gaz (OG)",
     "games": ["Call of Duty 4: Modern Warfare"],
     "faction": "22nd SAS Regiment",
     "first_appearance": "Call of Duty 4: Modern Warfare",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Gaz"
   },
   {
     "name": "Nikolai (OG)",
     "games": ["Call of Duty 4: Modern Warfare", "Modern Warfare 2 (2009)", "Modern Warfare 3 (2011)"],
     "faction": "Russian Loyalists; Task Force 141",
     "first_appearance": "Call of Duty 4: Modern Warfare",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Nikolai_(Modern_Warfare)"
   },
    {
     "name": "Simon 'Ghost' Riley (OG)",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "Task Force 141",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Simon_%22Ghost%22_Riley"
   },
   {
     "name": "Gary 'Roach' Sanderson",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "Task Force 141",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Gary_%22Roach%22_Sanderson"
   },
   {
     "name": "General Shepherd (OG)",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "US Army; Shadow Company",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Shepherd"
   },
    {
     "name": "Sgt. Foley",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "US Army Rangers",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Foley_(Modern_Warfare_2)"
   },
   {
     "name": "Cpl. Dunn",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "US Army Rangers",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Dunn"
   },
   {
     "name": "Pvt. James Ramirez",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "US Army Rangers",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/James_Ramirez"
   },
   {
     "name": "PFC Joseph Allen",
     "games": ["Modern Warfare 2 (2009)"],
     "faction": "US Army Rangers; CIA",
     "first_appearance": "Modern Warfare 2 (2009)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Joseph_Allen"
   },
   {
     "name": "Vladimir Makarov (OG)",
@@ -361,7 +368,7 @@ character_list = [
     "games": ["Modern Warfare 3 (2011)"],
     "faction": "Task Force 141; Russian Loyalists",
     "first_appearance": "Modern Warfare 3 (2011)",
-    "wiki_url": "https://fandom.com"
+    "wiki_url": "https://callofduty.fandom.com/wiki/Yuri_(Modern_Warfare)"
   }
 ]
 
