@@ -1,7 +1,11 @@
 from flask import Flask, jsonify, request
 
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder='static', static_url_path-'')
+@app.route('/')
+def index():
+  return send_from_directory('static', 'index.html')
+  
 
 
 character_list = [
