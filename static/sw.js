@@ -1,13 +1,13 @@
-const CACHE_NAME = "coddex-pwa-v1";
+const CACHE_NAME = "coddex-pwa-v2";
 const ASSETS = [
   "/",
   "/index.html",
   "/style.css",
   "/app.js",
   "/manifest.json",
-  "/icon.svg",
-  "/api/all",
-  "https://jsdelivr.net"
+  "/icon-192.png",
+  "/icon-512.png",
+  "/api/all"
 ];
 
 self.addEventListener("install", (event) => {
@@ -27,11 +27,14 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+  if (event.request.method !== "GET") return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        if (response && response.status === 200 && response.type === "basic") {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
         return response;
       })
       .catch(() => caches.match(event.request))
